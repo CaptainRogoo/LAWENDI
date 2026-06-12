@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LAWENDI Loans</title>
+</head>
+<body>
+
+<h1>LAWENDI Loan Management</h1>
+
+<form id="loanForm">
+
+<input type="number"
+id="client_id"
+placeholder="Client ID">
+
+<br><br>
+
+<input type="number"
+id="amount"
+placeholder="Loan Amount">
+
+<br><br>
+
+<input type="number"
+id="interest"
+placeholder="Interest">
+
+<br><br>
+
+<input type="date"
+id="issue_date">
+
+<br><br>
+
+<input type="date"
+id="due_date">
+
+<br><br>
+
+<select id="repayment_frequency">
+<option>Daily</option>
+<option>Weekly</option>
+<option>Monthly</option>
+</select>
+
+<br><br>
+
+<button type="submit">
+Create Loan
+</button>
+
+</form>
+
+<hr>
+
+<div id="loans"></div>
+
+<script src="/js/loans.js"></script>
+
+</body>
+</html>
+
